@@ -1,0 +1,35 @@
+{
+  "topic": "GEOGRAPHY",
+  "quiz": [
+    {
+      "id": 1,
+      "question": "Quel est le nom du fleuve le plus long du monde ?",
+      "choices": ["Le Nil", "Le Zelande", "Le Yangtsé", "Le Mississippi"],
+      "answer": 1
+    },
+    {
+      "id": 2,
+      "question": "Quelle est la capitale de la France ?",
+      "choices": ["Paris", "Lyon", "Marseille", "Bordeaux"],
+      "answer": 1
+    },
+    {
+      "id": 3,
+      "question": "Quel est le nom de la plus grande ile du monde ?",
+      "choices": ["Grande-Bretagne", "Grenade", "Groenland", "Java"],
+      "answer": 3
+    },
+    {
+      "id": 4,
+      "question": "Quelle est la capitale de l'Allemagne ?",
+      "choices": ["Berlin", "Hambourg", "Munich", "Frankfurt"],
+      "answer": 1
+    },
+    {
+      "id": 5,
+      "question": "Quel est le nom de la plus grande mer du monde ?",
+      "choices": ["La Mer Mediterranée", "La Mer Pacifique", "La Mer Noire", "La Mer d'Artabre"],
+      "answer": 2
+    }
+  ]
+}

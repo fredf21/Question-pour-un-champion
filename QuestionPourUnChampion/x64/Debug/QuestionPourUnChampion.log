@@ -1,0 +1,42 @@
+﻿  GameScene.cpp
+C:\Users\fredf\DEUXIEME_ANNEE_CPPLIBS\PRGF\pRGF\Pointer.h(1,1): warning C4828: The file contains a character starting at offset 0x62bf that is illegal in the current source character set (codepage 65001).
+  (compiling source file 'GameScene.cpp')
+  
+C:\Users\fredf\DEUXIEME_ANNEE_CPPLIBS\PRGF\pRGF\EnumScancode.h(1,1): warning C4828: The file contains a character starting at offset 0x83b that is illegal in the current source character set (codepage 65001).
+  (compiling source file 'GameScene.cpp')
+  
+C:\Users\fredf\DEUXIEME_ANNEE_CPPLIBS\PRGF\pRGF\EnumScancode.h(1,1): warning C4828: The file contains a character starting at offset 0x83c that is illegal in the current source character set (codepage 65001).
+  (compiling source file 'GameScene.cpp')
+  
+C:\Users\fredf\DEUXIEME_ANNEE_CPPLIBS\PRGF\pRGF\EnumScancode.h(1,1): warning C4828: The file contains a character starting at offset 0x856 that is illegal in the current source character set (codepage 65001).
+  (compiling source file 'GameScene.cpp')
+  
+C:\Users\fredf\DEUXIEME_ANNEE_CPPLIBS\PRGF\pRGF\EnumScancode.h(1,1): warning C4828: The file contains a character starting at offset 0x85d that is illegal in the current source character set (codepage 65001).
+  (compiling source file 'GameScene.cpp')
+  
+C:\Users\fredf\DEUXIEME_ANNEE_CPPLIBS\PRGF\pRGF\EnumScancode.h(1,1): warning C4828: The file contains a character starting at offset 0x86c that is illegal in the current source character set (codepage 65001).
+  (compiling source file 'GameScene.cpp')
+  
+C:\Users\fredf\DEUXIEME_ANNEE_CPPLIBS\PRGF\pRGF\EnumScancode.h(1,1): warning C4828: The file contains a character starting at offset 0x86d that is illegal in the current source character set (codepage 65001).
+  (compiling source file 'GameScene.cpp')
+  
+C:\Users\fredf\DEUXIEME_ANNEE_CPPLIBS\PRGF\pRGF\EnumScancode.h(1,1): warning C4828: The file contains a character starting at offset 0x885 that is illegal in the current source character set (codepage 65001).
+  (compiling source file 'GameScene.cpp')
+  
+C:\Users\fredf\DEUXIEME_ANNEE_CPPLIBS\PRGF\pRGF\EnumScancode.h(1,1): warning C4828: The file contains a character starting at offset 0x897 that is illegal in the current source character set (codepage 65001).
+  (compiling source file 'GameScene.cpp')
+  
+C:\Users\fredf\DEUXIEME_ANNEE_CPPLIBS\PRGF\pRGF\EnumScancode.h(1,1): warning C4828: The file contains a character starting at offset 0x13b6 that is illegal in the current source character set (codepage 65001).
+  (compiling source file 'GameScene.cpp')
+  
+C:\Users\fredf\DEUXIEME_ANNEE_CPPLIBS\PRGF\pRGF\EnumScancode.h(1,1): warning C4828: The file contains a character starting at offset 0x13b7 that is illegal in the current source character set (codepage 65001).
+  (compiling source file 'GameScene.cpp')
+  
+C:\Users\fredf\DEUXIEME_ANNEE_CPPLIBS\PRGF\pRGF\EnumScancode.h(1,1): warning C4828: The file contains a character starting at offset 0x13b8 that is illegal in the current source character set (codepage 65001).
+  (compiling source file 'GameScene.cpp')
+  
+C:\Users\fredf\DEUXIEME_ANNEE_CPPLIBS\PRGF\pRGF\TextStyle.h(1,1): warning C4828: The file contains a character starting at offset 0x6866 that is illegal in the current source character set (codepage 65001).
+  (compiling source file 'GameScene.cpp')
+  
+C:\Users\fredf\CCNB_DEUXIEME_ANNEE\PROG-1370\GROUPE-1\QuestionPourUnChampion\QuestionPourUnChampion\GameScene.cpp(1028,38): warning C4018: '>=': signed/unsigned mismatch
+  QuestionPourUnChampion.vcxproj -> C:\Users\fredf\CCNB_DEUXIEME_ANNEE\PROG-1370\GROUPE-1\QuestionPourUnChampion\x64\Debug\QuestionPourUnChampion.exe

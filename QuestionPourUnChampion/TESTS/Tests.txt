@@ -1,0 +1,123 @@
+------------------ 27 fevrier 2026-------------------
+
+Test 1 : 
+Fonctionnalité testée : Test de calcul des scores en reseau (#20)
+Resultat : Test effectue avec success
+
+Test 2 : 
+Fonctionnalité testée : Tester le passage a la question suivante (#16)
+Resultat : Test effectue avec success
+
+Test 3 : 
+Fonctionnalité testée : Verifier que le buzzer fonctionne correctement (#17)
+Resultat : Test effectue avec success
+
+
+------------------------11 Mars 2026------------------
+
+Test 1 : 
+Fonctionnalité testée : Test bouton "Partie en reseau" (#43)
+Resultat : Test effectue avec success
+
+
+Test 2 : 
+Fonctionnalité testée : Test bouton "Partie en solo" (#42)
+Resultat : Test effectue avec success
+
+Test 3 : 
+Fonctionnalité testée : Test bouton "PRET" (#35)
+Resultat : Test effectue avec success
+
+
+------------------------20 Mars 2026------------------
+
+Test 1 : 
+Fonctionnalité testée : Test de l'affichage du timer 
+Resultat : Bug (le timer commence a 15 au lieu de commencer a 20)
+
+
+
+------------------------26 Mars 2026------------------
+Test 1 : 
+Fonctionnalité testée : Test du mode solo 
+Resultat : Bug (Les questions et réponses ne viennent du LLM)
+
+
+------------------------27 Mars 2026------------------
+Test 1 : 
+Fonctionnalité testée : Test de connectivite Mode solo/ Mode reseau(Effectue sur différents ordinateurs)
+Résultat :
+- Mode reseau : Test effectue avec succès
+- Mode solo : Crash lors du lancement  
+
+
+------------------------09 avril 2026------------------
+Test (tache #82) : 
+Fonctionnalité testée : Le mode solo reste bloqué sur le chargement des questions puis le jeu se ferme
+Machine utilisées pour les tests:
+- Clairio
+- Paulin
+- Mamadou
+- Hajar
+- Wallis
+
+Résultat :
+- Mode solo : Crash lors du lancement
+
+Causes :
+Le crash de l’application est causé par une incompatibilité CPU.
+Explication simple :
+Le LLM utilise une bibliothèque (ggml-cpu.dll) compilée avec des instructions avancées (AVX2 / FMA).
+Ces instructions ne sont pas supportées sur certains ordinateurs plus anciens, ce qui provoque un crash (erreur 0xc000001d).
+
+Conclusion :
+Le programme a été compilé pour un CPU récent mais est exécuté sur des CPU incompatibles.
+
+
+Test (tache #83) : 
+Fonctionnalité testée : Après avoir cliqué sur PARTIE SOLO, je choisis le thème Informatique je valide, mais cela ne fonctionne pas.
+Machine utilisées pour les tests:
+- Clairio
+- Paulin
+- Mamadou
+- Hajar
+- Wallis
+
+Résultat :
+- Mode solo : Crash lors du lancement
+
+Causes :
+Le crash de l’application est causé par une incompatibilité CPU.
+Explication simple :
+Le LLM utilise une bibliothèque (ggml-cpu.dll) compilée avec des instructions avancées (AVX2 / FMA).
+Ces instructions ne sont pas supportées sur certains ordinateurs plus anciens, ce qui provoque un crash (erreur 0xc000001d).
+
+Conclusion :
+Le programme a été compilé pour un CPU récent mais est exécuté sur des CPU incompatibles.
+
+
+
+Test (tache #85) : 
+Fonctionnalité testée : Après avoir cliqué sur PARTIE SOLO, je choisis le thème Programmation je valide, mais cela ne fonctionne pas.
+Machine utilisées pour les tests:
+- Clairio
+- Paulin
+- Mamadou
+- Hajar
+- Wallis
+
+Résultat :
+- Mode solo : Crash lors du lancement
+
+Causes :
+Le crash de l’application est causé par une incompatibilité CPU.
+Explication simple :
+Le LLM utilise une bibliothèque (ggml-cpu.dll) compilée avec des instructions avancées (AVX2 / FMA).
+Ces instructions ne sont pas supportées sur certains ordinateurs plus anciens, ce qui provoque un crash (erreur 0xc000001d).
+
+Conclusion :
+Le programme a été compilé pour un CPU récent mais est exécuté sur des CPU incompatibles.
+
+
+
+
